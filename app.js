@@ -2,8 +2,8 @@ require('dotenv').config();
 const express = require('express');
 const cors = require('cors');
 
-const conectarDB = require('./config/db');
-const rutas = require('./routes/multimediaRoutes');
+const conectarDB = require('./backend/config/db');
+const rutas = require('./backend/routes/multimediaRoutes');
 
 const app = express();
 
